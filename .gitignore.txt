@@ -1,0 +1,19 @@
+# Ignore build and binary files
+build/
+*.o
+*.exe
+*.obj
+*.dll
+*.pdb
+*.cache
+*.log
+
+# Ignore Qt temporary files
+*.user
+*.pro.user
+*.qrc.depends
+*.qmake.stash
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
